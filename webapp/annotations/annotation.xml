@@ -1,0 +1,66 @@
+<edmx:Edmx xmlns:edmx="http://docs.oasis-open.org/odata/ns/edmx" Version="4.0">
+    <edmx:Reference Uri="https://sap.github.io/odata-vocabularies/vocabularies/UI.xml">
+        <edmx:Include Namespace="com.sap.vocabularies.UI.v1" Alias="UI"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata4/sap/zsrv_binding_001/srvd/sap/zsrv_dn_001/0001/$metadata">
+        <edmx:Include Namespace="com.sap.gateway.srvd.zsrv_dn_001.v0001" Alias="SAP__self"/>
+    </edmx:Reference>
+    <edmx:DataServices>
+        <Schema xmlns="http://docs.oasis-open.org/odata/ns/edm" Namespace="local">
+            <Annotations Target="SAP__self.ZDN_HEADER_001Type">
+                <Annotation Term="UI.Identification">
+                    <Collection>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="DeliveryDocument"/>
+                            <PropertyValue Property="Value" Path="delivery_document"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="DeliveryRoute"/>
+                            <PropertyValue Property="Value" Path="actual_delivery_route"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="BillOfLading"/>
+                            <PropertyValue Property="Value" Path="bill_of_lading"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="CreatedByUser"/>
+                            <PropertyValue Property="Value" Path="created_by_user"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="DeliverDate"/>
+                            <PropertyValue Property="Value" Path="delivery_date"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="DeliverDocumentBySuppl"/>
+                            <PropertyValue Property="Value" Path="delivery_document_by_suppl"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="TotalNumberOfPackage"/>
+                            <PropertyValue Property="Value" Path="total_number_of_package"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="ShippingPoint"/>
+                            <PropertyValue Property="Value" Path="shipping_point"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="ShippingType"/>
+                            <PropertyValue Property="Value" Path="shipping_type"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="ShipToParty"/>
+                            <PropertyValue Property="Value" Path="ship_to_party"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="SalesOrganization"/>
+                            <PropertyValue Property="Value" Path="sales_organization"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="TransactionCurrency"/>
+                            <PropertyValue Property="Value" Path="transaction_currency"/>
+                        </Record>
+                    </Collection>
+                </Annotation>
+            </Annotations>
+        </Schema>
+    </edmx:DataServices>
+</edmx:Edmx>

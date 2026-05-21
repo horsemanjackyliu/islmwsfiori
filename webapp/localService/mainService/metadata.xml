@@ -1,0 +1,1049 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="4.0" xmlns:edmx="http://docs.oasis-open.org/odata/ns/edmx" xmlns="http://docs.oasis-open.org/odata/ns/edm">
+    <edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_AGGREGATION',Version='0001',SAP__Origin='LOCAL')/$value">
+        <edmx:Include Namespace="Org.OData.Aggregation.V1" Alias="SAP__aggregation"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_ANALYTICS',Version='0001',SAP__Origin='LOCAL')/$value">
+        <edmx:Include Namespace="com.sap.vocabularies.Analytics.v1" Alias="SAP__analytics"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_AUTHORIZATION',Version='0001',SAP__Origin='LOCAL')/$value">
+        <edmx:Include Namespace="Org.OData.Authorization.V1" Alias="SAP__authorization"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_CAPABILITIES',Version='0001',SAP__Origin='LOCAL')/$value">
+        <edmx:Include Namespace="Org.OData.Capabilities.V1" Alias="SAP__capabilities"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_CODELIST',Version='0001',SAP__Origin='LOCAL')/$value">
+        <edmx:Include Namespace="com.sap.vocabularies.CodeList.v1" Alias="SAP__CodeList"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_COMMON',Version='0001',SAP__Origin='LOCAL')/$value">
+        <edmx:Include Namespace="com.sap.vocabularies.Common.v1" Alias="SAP__common"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_COMMUNICATION',Version='0001',SAP__Origin='LOCAL')/$value">
+        <edmx:Include Namespace="com.sap.vocabularies.Communication.v1" Alias="SAP__communication"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_CORE',Version='0001',SAP__Origin='LOCAL')/$value">
+        <edmx:Include Namespace="Org.OData.Core.V1" Alias="SAP__core"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_HIERARCHY',Version='0001',SAP__Origin='LOCAL')/$value">
+        <edmx:Include Namespace="com.sap.vocabularies.Hierarchy.v1" Alias="SAP__hierarchy"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_HTML5',Version='0001',SAP__Origin='LOCAL')/$value">
+        <edmx:Include Namespace="com.sap.vocabularies.HTML5.v1" Alias="SAP__HTML5"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_MEASURES',Version='0001',SAP__Origin='LOCAL')/$value">
+        <edmx:Include Namespace="Org.OData.Measures.V1" Alias="SAP__measures"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_ODM',Version='0001',SAP__Origin='LOCAL')/$value">
+        <edmx:Include Namespace="com.sap.vocabularies.ODM.v1" Alias="SAP__ODM"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_PDF',Version='0001',SAP__Origin='LOCAL')/$value">
+        <edmx:Include Namespace="com.sap.vocabularies.PDF.v1" Alias="SAP__PDF"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_PERSONALDATA',Version='0001',SAP__Origin='LOCAL')/$value">
+        <edmx:Include Namespace="com.sap.vocabularies.PersonalData.v1" Alias="SAP__personalData"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_SESSION',Version='0001',SAP__Origin='LOCAL')/$value">
+        <edmx:Include Namespace="com.sap.vocabularies.Session.v1" Alias="SAP__session"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_SUPPORT',Version='0001',SAP__Origin='LOCAL')/$value">
+        <edmx:Include Namespace="com.sap.vocabularies.Support.v1" Alias="SAP__support"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_UI',Version='0001',SAP__Origin='LOCAL')/$value">
+        <edmx:Include Namespace="com.sap.vocabularies.UI.v1" Alias="SAP__UI"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_VALIDATION',Version='0001',SAP__Origin='LOCAL')/$value">
+        <edmx:Include Namespace="Org.OData.Validation.V1" Alias="SAP__validation"/>
+    </edmx:Reference>
+    <edmx:DataServices>
+        <Schema Namespace="com.sap.gateway.srvd.zsrv_dn_001.v0001" Alias="SAP__self">
+            <Annotation Term="SAP__core.SchemaVersion" String="1.0.0"/>
+            <EntityType Name="ZDN_HEADER_001Type">
+                <Key>
+                    <PropertyRef Name="delivery_document"/>
+                </Key>
+                <Property Name="delivery_document" Type="Edm.String" Nullable="false" MaxLength="10"/>
+                <Property Name="actual_delivery_route" Type="Edm.String" Nullable="false" MaxLength="6"/>
+                <Property Name="bill_of_lading" Type="Edm.String" Nullable="false" MaxLength="35"/>
+                <Property Name="complete_delivery_is_defin" Type="Edm.Boolean" Nullable="false"/>
+                <Property Name="created_by_user" Type="Edm.String" Nullable="false" MaxLength="12"/>
+                <Property Name="customer_group" Type="Edm.String" Nullable="false" MaxLength="2"/>
+                <Property Name="delivery_block_reason" Type="Edm.String" Nullable="false" MaxLength="2"/>
+                <Property Name="delivery_date" Type="Edm.DateTimeOffset" Precision="7"/>
+                <Property Name="delivery_document_by_suppl" Type="Edm.String" Nullable="false" MaxLength="35"/>
+                <Property Name="delivery_document_type" Type="Edm.String" Nullable="false" MaxLength="4"/>
+                <Property Name="delivery_is_in_plant" Type="Edm.Boolean" Nullable="false"/>
+                <Property Name="delivery_priority" Type="Edm.String" Nullable="false" MaxLength="2"/>
+                <Property Name="delivery_version" Type="Edm.String" Nullable="false" MaxLength="4"/>
+                <Property Name="depreciation_percentage" Type="Edm.Decimal" Nullable="false" Precision="3" Scale="2"/>
+                <Property Name="distr_status_by_decentrali" Type="Edm.String" Nullable="false" MaxLength="1"/>
+                <Property Name="etag" Type="Edm.String" Nullable="false"/>
+                <Property Name="external_identification_ty" Type="Edm.String" Nullable="false" MaxLength="1"/>
+                <Property Name="external_transport_system" Type="Edm.String" Nullable="false" MaxLength="5"/>
+                <Property Name="factory_calendar_by_custom" Type="Edm.String" Nullable="false" MaxLength="2"/>
+                <Property Name="goods_issue_or_receipt_sli" Type="Edm.String" Nullable="false" MaxLength="10"/>
+                <Property Name="goods_issue_time" Type="Edm.TimeOfDay" Nullable="false"/>
+                <Property Name="handling_unit_in_stock" Type="Edm.String" Nullable="false" MaxLength="1"/>
+                <Property Name="hdr_general_incompletion_s" Type="Edm.String" Nullable="false" MaxLength="1"/>
+                <Property Name="hdr_goods_mvt_incompletion" Type="Edm.String" Nullable="false" MaxLength="1"/>
+                <Property Name="header_billg_incompletion" Type="Edm.String" Nullable="false" MaxLength="1"/>
+                <Property Name="header_billing_block_reaso" Type="Edm.String" Nullable="false" MaxLength="2"/>
+                <Property Name="header_deliv_incompletion" Type="Edm.String" Nullable="false" MaxLength="1"/>
+                <Property Name="header_gross_weight" Type="Edm.Decimal" Nullable="false" Precision="11" Scale="3"/>
+                <Property Name="header_net_weight" Type="Edm.Decimal" Nullable="false" Precision="11" Scale="3"/>
+                <Property Name="header_packing_incompletio" Type="Edm.String" Nullable="false" MaxLength="1"/>
+                <Property Name="header_pickg_incompletion" Type="Edm.String" Nullable="false" MaxLength="1"/>
+                <Property Name="header_volume" Type="Edm.Decimal" Nullable="false" Precision="11" Scale="3"/>
+                <Property Name="header_volume_unit" Type="Edm.String" Nullable="false" MaxLength="3"/>
+                <Property Name="header_weight_unit" Type="Edm.String" Nullable="false" MaxLength="3"/>
+                <Property Name="incoterms_classification" Type="Edm.String" Nullable="false" MaxLength="3"/>
+                <Property Name="incoterms_transfer_locatio" Type="Edm.String" Nullable="false" MaxLength="28"/>
+                <Property Name="internal_financial_documen" Type="Edm.String" Nullable="false" MaxLength="10"/>
+                <Property Name="is_delivery_for_single_war" Type="Edm.String" Nullable="false" MaxLength="1"/>
+                <Property Name="is_export_delivery" Type="Edm.String" Nullable="false" MaxLength="1"/>
+                <Property Name="last_changed_by_user" Type="Edm.String" Nullable="false" MaxLength="12"/>
+                <Property Name="loading_point" Type="Edm.String" Nullable="false" MaxLength="2"/>
+                <Property Name="means_of_transport" Type="Edm.String" Nullable="false" MaxLength="20"/>
+                <Property Name="means_of_transport_ref_mat" Type="Edm.String" Nullable="false" MaxLength="40"/>
+                <Property Name="means_of_transport_type" Type="Edm.String" Nullable="false" MaxLength="4"/>
+                <Property Name="order_combination_is_allow" Type="Edm.Boolean" Nullable="false"/>
+                <Property Name="order_id" Type="Edm.String" Nullable="false" MaxLength="12"/>
+                <Property Name="overall_deliv_conf_status" Type="Edm.String" Nullable="false" MaxLength="1"/>
+                <Property Name="overall_deliv_reltd_billg" Type="Edm.String" Nullable="false" MaxLength="1"/>
+                <Property Name="overall_goods_movement_sta" Type="Edm.String" Nullable="false" MaxLength="1"/>
+                <Property Name="overall_intco_billing_stat" Type="Edm.String" Nullable="false" MaxLength="1"/>
+                <Property Name="overall_packing_status" Type="Edm.String" Nullable="false" MaxLength="1"/>
+                <Property Name="overall_picking_conf_statu" Type="Edm.String" Nullable="false" MaxLength="1"/>
+                <Property Name="overall_picking_status" Type="Edm.String" Nullable="false" MaxLength="1"/>
+                <Property Name="overall_proof_of_delivery" Type="Edm.String" Nullable="false" MaxLength="1"/>
+                <Property Name="overall_sdprocess_status" Type="Edm.String" Nullable="false" MaxLength="1"/>
+                <Property Name="overall_warehouse_activity" Type="Edm.String" Nullable="false" MaxLength="1"/>
+                <Property Name="ovrl_itm_deliv_incompletio" Type="Edm.String" Nullable="false" MaxLength="1"/>
+                <Property Name="ovrl_itm_gds_mvt_incomplet" Type="Edm.String" Nullable="false" MaxLength="1"/>
+                <Property Name="ovrl_itm_general_incomplet" Type="Edm.String" Nullable="false" MaxLength="1"/>
+                <Property Name="ovrl_itm_packing_incomplet" Type="Edm.String" Nullable="false" MaxLength="1"/>
+                <Property Name="ovrl_itm_picking_incomplet" Type="Edm.String" Nullable="false" MaxLength="1"/>
+                <Property Name="payment_guarantee_procedur" Type="Edm.String" Nullable="false" MaxLength="6"/>
+                <Property Name="picked_items_location" Type="Edm.String" Nullable="false" MaxLength="20"/>
+                <Property Name="proposed_delivery_route" Type="Edm.String" Nullable="false" MaxLength="6"/>
+                <Property Name="receiving_plant" Type="Edm.String" Nullable="false" MaxLength="4"/>
+                <Property Name="receivinglocationtimezone" Type="Edm.String" Nullable="false" MaxLength="6"/>
+                <Property Name="route_schedule" Type="Edm.String" Nullable="false" MaxLength="10"/>
+                <Property Name="sales_district" Type="Edm.String" Nullable="false" MaxLength="6"/>
+                <Property Name="sales_office" Type="Edm.String" Nullable="false" MaxLength="4"/>
+                <Property Name="sales_organization" Type="Edm.String" Nullable="false" MaxLength="4"/>
+                <Property Name="sddocument_category" Type="Edm.String" Nullable="false" MaxLength="4"/>
+                <Property Name="ship_to_party" Type="Edm.String" Nullable="false" MaxLength="10"/>
+                <Property Name="shipment_block_reason" Type="Edm.String" Nullable="false" MaxLength="2"/>
+                <Property Name="shipping_condition" Type="Edm.String" Nullable="false" MaxLength="2"/>
+                <Property Name="shipping_point" Type="Edm.String" Nullable="false" MaxLength="4"/>
+                <Property Name="shipping_type" Type="Edm.String" Nullable="false" MaxLength="2"/>
+                <Property Name="sold_to_party" Type="Edm.String" Nullable="false" MaxLength="10"/>
+                <Property Name="special_processing_code" Type="Edm.String" Nullable="false" MaxLength="4"/>
+                <Property Name="statistics_currency" Type="Edm.String" Nullable="false" MaxLength="5"/>
+                <Property Name="supplier" Type="Edm.String" Nullable="false" MaxLength="10"/>
+                <Property Name="total_block_status" Type="Edm.String" Nullable="false" MaxLength="1"/>
+                <Property Name="total_credit_check_status" Type="Edm.String" Nullable="false" MaxLength="1"/>
+                <Property Name="total_number_of_package" Type="Edm.String" Nullable="false" MaxLength="5"/>
+                <Property Name="transaction_currency" Type="Edm.String" Nullable="false" MaxLength="5"/>
+                <Property Name="transportation_group" Type="Edm.String" Nullable="false" MaxLength="4"/>
+                <Property Name="unloading_point_name" Type="Edm.String" Nullable="false" MaxLength="25"/>
+                <Property Name="warehouse" Type="Edm.String" Nullable="false" MaxLength="3"/>
+                <Property Name="warehouse_gate" Type="Edm.String" Nullable="false" MaxLength="3"/>
+                <Property Name="warehouse_staging_area" Type="Edm.String" Nullable="false" MaxLength="10"/>
+                <Property Name="SAP__Messages" Type="Collection(com.sap.gateway.srvd.zsrv_dn_001.v0001.SAP__Message)" Nullable="false"/>
+                <NavigationProperty Name="_items" Type="Collection(com.sap.gateway.srvd.zsrv_dn_001.v0001.ZDN_ITEM_001Type)" Partner="_headers">
+                    <OnDelete Action="Cascade"/>
+                </NavigationProperty>
+                <NavigationProperty Name="_partners" Type="Collection(com.sap.gateway.srvd.zsrv_dn_001.v0001.ZDN_ADDRESS_001Type)" Partner="_header">
+                    <OnDelete Action="Cascade"/>
+                </NavigationProperty>
+            </EntityType>
+            <EntityType Name="ZDN_ADDRESS_001Type">
+                <Key>
+                    <PropertyRef Name="delivery_document"/>
+                    <PropertyRef Name="partner_function"/>
+                </Key>
+                <Property Name="delivery_document" Type="Edm.String" Nullable="false" MaxLength="10"/>
+                <Property Name="partner_function" Type="Edm.String" Nullable="false" MaxLength="2"/>
+                <Property Name="delivery_version" Type="Edm.String" Nullable="false" MaxLength="4"/>
+                <Property Name="additional_street_prefix_n" Type="Edm.String" Nullable="false" MaxLength="40"/>
+                <Property Name="address_id" Type="Edm.String" Nullable="false" MaxLength="10"/>
+                <Property Name="additional_street_suffix_n" Type="Edm.String" Nullable="false" MaxLength="40"/>
+                <Property Name="address_time_zone" Type="Edm.String" Nullable="false" MaxLength="6"/>
+                <Property Name="building" Type="Edm.String" Nullable="false" MaxLength="20"/>
+                <Property Name="business_partner_name_1" Type="Edm.String" Nullable="false" MaxLength="40"/>
+                <Property Name="business_partner_name_2" Type="Edm.String" Nullable="false" MaxLength="40"/>
+                <Property Name="business_partner_name_3" Type="Edm.String" Nullable="false" MaxLength="40"/>
+                <Property Name="business_partner_name_4" Type="Edm.String" Nullable="false" MaxLength="40"/>
+                <Property Name="person_family_name" Type="Edm.String" Nullable="false" MaxLength="40"/>
+                <Property Name="person_given_name" Type="Edm.String" Nullable="false" MaxLength="40"/>
+                <Property Name="care_of_name" Type="Edm.String" Nullable="false" MaxLength="40"/>
+                <Property Name="city_name" Type="Edm.String" Nullable="false" MaxLength="40"/>
+                <Property Name="company_postal_code" Type="Edm.String" Nullable="false" MaxLength="10"/>
+                <Property Name="correspondence_language" Type="Edm.String" Nullable="false" MaxLength="2"/>
+                <Property Name="country" Type="Edm.String" Nullable="false" MaxLength="3"/>
+                <Property Name="county" Type="Edm.String" Nullable="false" MaxLength="40"/>
+                <Property Name="delivery_service_number" Type="Edm.String" Nullable="false" MaxLength="10"/>
+                <Property Name="delivery_service_type_code" Type="Edm.String" Nullable="false" MaxLength="4"/>
+                <Property Name="district" Type="Edm.String" Nullable="false" MaxLength="40"/>
+                <Property Name="email_address" Type="Edm.String" Nullable="false" MaxLength="241"/>
+                <Property Name="fax_number" Type="Edm.String" Nullable="false" MaxLength="30"/>
+                <Property Name="fax_number_extension" Type="Edm.String" Nullable="false" MaxLength="10"/>
+                <Property Name="floor" Type="Edm.String" Nullable="false" MaxLength="10"/>
+                <Property Name="form_of_address" Type="Edm.String" Nullable="false" MaxLength="4"/>
+                <Property Name="home_city_name" Type="Edm.String" Nullable="false" MaxLength="40"/>
+                <Property Name="house_number" Type="Edm.String" Nullable="false" MaxLength="10"/>
+                <Property Name="house_number_supplement_te" Type="Edm.String" Nullable="false" MaxLength="10"/>
+                <Property Name="mobile_phone_number" Type="Edm.String" Nullable="false" MaxLength="30"/>
+                <Property Name="phone_number" Type="Edm.String" Nullable="false" MaxLength="30"/>
+                <Property Name="phone_number_extension" Type="Edm.String" Nullable="false" MaxLength="10"/>
+                <Property Name="pobox" Type="Edm.String" Nullable="false" MaxLength="10"/>
+                <Property Name="pobox_deviating_city_name" Type="Edm.String" Nullable="false" MaxLength="40"/>
+                <Property Name="pobox_deviating_country" Type="Edm.String" Nullable="false" MaxLength="3"/>
+                <Property Name="pobox_deviating_region" Type="Edm.String" Nullable="false" MaxLength="3"/>
+                <Property Name="pobox_is_without_number" Type="Edm.Boolean" Nullable="false"/>
+                <Property Name="pobox_lobby_name" Type="Edm.String" Nullable="false" MaxLength="40"/>
+                <Property Name="pobox_postal_code" Type="Edm.String" Nullable="false" MaxLength="10"/>
+                <Property Name="postal_code" Type="Edm.String" Nullable="false" MaxLength="10"/>
+                <Property Name="prfrd_comm_medium_type" Type="Edm.String" Nullable="false" MaxLength="3"/>
+                <Property Name="region" Type="Edm.String" Nullable="false" MaxLength="3"/>
+                <Property Name="room_number" Type="Edm.String" Nullable="false" MaxLength="10"/>
+                <Property Name="street_name" Type="Edm.String" Nullable="false" MaxLength="60"/>
+                <Property Name="street_prefix_name" Type="Edm.String" Nullable="false" MaxLength="40"/>
+                <Property Name="street_suffix_name" Type="Edm.String" Nullable="false" MaxLength="40"/>
+                <Property Name="tax_jurisdiction" Type="Edm.String" Nullable="false" MaxLength="15"/>
+                <Property Name="transport_zone" Type="Edm.String" Nullable="false" MaxLength="10"/>
+                <NavigationProperty Name="_header" Type="com.sap.gateway.srvd.zsrv_dn_001.v0001.ZDN_HEADER_001Type" Nullable="false" Partner="_partners">
+                    <ReferentialConstraint Property="delivery_document" ReferencedProperty="delivery_document"/>
+                </NavigationProperty>
+            </EntityType>
+            <EntityType Name="ZDN_ITEM_001Type">
+                <Key>
+                    <PropertyRef Name="delivery_document"/>
+                    <PropertyRef Name="delivery_document_item"/>
+                </Key>
+                <Property Name="delivery_document" Type="Edm.String" Nullable="false" MaxLength="10"/>
+                <Property Name="delivery_document_item" Type="Edm.String" Nullable="false" MaxLength="6"/>
+                <Property Name="actual_delivered_qty_in_ba" Type="Edm.Decimal" Nullable="false" Precision="10" Scale="3"/>
+                <Property Name="actual_delivery_quantity" Type="Edm.Decimal" Nullable="false" Precision="10" Scale="3"/>
+                <Property Name="additional_customer_group" Type="Edm.String" Nullable="false" MaxLength="3"/>
+                <Property Name="additional_customer_grou_2" Type="Edm.String" Nullable="false" MaxLength="3"/>
+                <Property Name="additional_customer_grou_3" Type="Edm.String" Nullable="false" MaxLength="3"/>
+                <Property Name="additional_customer_grou_4" Type="Edm.String" Nullable="false" MaxLength="3"/>
+                <Property Name="additional_customer_grou_5" Type="Edm.String" Nullable="false" MaxLength="3"/>
+                <Property Name="additional_material_group" Type="Edm.String" Nullable="false" MaxLength="3"/>
+                <Property Name="additional_material_grou_2" Type="Edm.String" Nullable="false" MaxLength="3"/>
+                <Property Name="additional_material_grou_3" Type="Edm.String" Nullable="false" MaxLength="3"/>
+                <Property Name="additional_material_grou_4" Type="Edm.String" Nullable="false" MaxLength="3"/>
+                <Property Name="additional_material_grou_5" Type="Edm.String" Nullable="false" MaxLength="3"/>
+                <Property Name="alternate_product_number" Type="Edm.String" Nullable="false" MaxLength="40"/>
+                <Property Name="base_unit" Type="Edm.String" Nullable="false" MaxLength="3"/>
+                <Property Name="batch" Type="Edm.String" Nullable="false" MaxLength="10"/>
+                <Property Name="batch_by_supplier" Type="Edm.String" Nullable="false" MaxLength="15"/>
+                <Property Name="batch_classification" Type="Edm.String" Nullable="false" MaxLength="18"/>
+                <Property Name="bomexplosion" Type="Edm.String" Nullable="false" MaxLength="8"/>
+                <Property Name="business_area" Type="Edm.String" Nullable="false" MaxLength="4"/>
+                <Property Name="consumption_posting" Type="Edm.String" Nullable="false" MaxLength="1"/>
+                <Property Name="controlling_area" Type="Edm.String" Nullable="false" MaxLength="4"/>
+                <Property Name="cost_center" Type="Edm.String" Nullable="false" MaxLength="10"/>
+                <Property Name="created_by_user" Type="Edm.String" Nullable="false" MaxLength="12"/>
+                <Property Name="creation_date" Type="Edm.DateTimeOffset" Precision="7"/>
+                <Property Name="creation_time" Type="Edm.TimeOfDay" Nullable="false"/>
+                <Property Name="cust_engineering_chg_statu" Type="Edm.String" Nullable="false" MaxLength="17"/>
+                <Property Name="delivery_document_item_cat" Type="Edm.String" Nullable="false" MaxLength="4"/>
+                <Property Name="delivery_document_item_tex" Type="Edm.String" Nullable="false" MaxLength="40"/>
+                <Property Name="delivery_group" Type="Edm.String" Nullable="false" MaxLength="3"/>
+                <Property Name="delivery_quantity_unit" Type="Edm.String" Nullable="false" MaxLength="3"/>
+                <Property Name="delivery_related_billing_s" Type="Edm.String" Nullable="false" MaxLength="1"/>
+                <Property Name="delivery_to_base_quantity" Type="Edm.Decimal" Nullable="false" Precision="3"/>
+                <Property Name="delivery_to_base_quantit_2" Type="Edm.Decimal" Nullable="false" Precision="3"/>
+                <Property Name="delivery_version" Type="Edm.String" Nullable="false" MaxLength="4"/>
+                <Property Name="department_classification" Type="Edm.String" Nullable="false" MaxLength="4"/>
+                <Property Name="distribution_channel" Type="Edm.String" Nullable="false" MaxLength="2"/>
+                <Property Name="division" Type="Edm.String" Nullable="false" MaxLength="2"/>
+                <Property Name="eudelivery_item_arcstatus" Type="Edm.String" Nullable="false" MaxLength="1"/>
+                <Property Name="fixed_shipg_procg_duration" Type="Edm.Decimal" Nullable="false" Precision="3" Scale="2"/>
+                <Property Name="glaccount" Type="Edm.String" Nullable="false" MaxLength="10"/>
+                <Property Name="goods_movement_reason_code" Type="Edm.String" Nullable="false" MaxLength="4"/>
+                <Property Name="goods_movement_status" Type="Edm.String" Nullable="false" MaxLength="1"/>
+                <Property Name="goods_movement_type" Type="Edm.String" Nullable="false" MaxLength="3"/>
+                <Property Name="higher_lvl_itm_of_bat_splt" Type="Edm.String" Nullable="false" MaxLength="6"/>
+                <Property Name="higher_level_item" Type="Edm.String" Nullable="false" MaxLength="6"/>
+                <Property Name="inspection_lot" Type="Edm.String" Nullable="false" MaxLength="12"/>
+                <Property Name="inspection_partial_lot" Type="Edm.String" Nullable="false" MaxLength="6"/>
+                <Property Name="intercompany_billing_statu" Type="Edm.String" Nullable="false" MaxLength="1"/>
+                <Property Name="international_article_numb" Type="Edm.String" Nullable="false" MaxLength="18"/>
+                <Property Name="inventory_special_stock_ty" Type="Edm.String" Nullable="false" MaxLength="1"/>
+                <Property Name="inventory_valuation_type" Type="Edm.String" Nullable="false" MaxLength="10"/>
+                <Property Name="is_completely_delivered" Type="Edm.Boolean" Nullable="false"/>
+                <Property Name="is_not_goods_movements_rel" Type="Edm.String" Nullable="false" MaxLength="1"/>
+                <Property Name="is_separate_valuation" Type="Edm.Boolean" Nullable="false"/>
+                <Property Name="issg_or_rcvg_batch" Type="Edm.String" Nullable="false" MaxLength="10"/>
+                <Property Name="issg_or_rcvg_material" Type="Edm.String" Nullable="false" MaxLength="40"/>
+                <Property Name="issg_or_rcvg_spcl_stock_in" Type="Edm.String" Nullable="false" MaxLength="1"/>
+                <Property Name="issg_or_rcvg_stock_categor" Type="Edm.String" Nullable="false" MaxLength="1"/>
+                <Property Name="issg_or_rcvg_valuation_typ" Type="Edm.String" Nullable="false" MaxLength="10"/>
+                <Property Name="issuing_or_receiving_plant" Type="Edm.String" Nullable="false" MaxLength="4"/>
+                <Property Name="issuing_or_receiving_stora" Type="Edm.String" Nullable="false" MaxLength="4"/>
+                <Property Name="item_billing_block_reason" Type="Edm.String" Nullable="false" MaxLength="2"/>
+                <Property Name="item_billing_incompletion" Type="Edm.String" Nullable="false" MaxLength="1"/>
+                <Property Name="item_delivery_incompletion" Type="Edm.String" Nullable="false" MaxLength="1"/>
+                <Property Name="item_gds_mvt_incompletion" Type="Edm.String" Nullable="false" MaxLength="1"/>
+                <Property Name="item_general_incompletion" Type="Edm.String" Nullable="false" MaxLength="1"/>
+                <Property Name="item_gross_weight" Type="Edm.Decimal" Nullable="false" Precision="11" Scale="3"/>
+                <Property Name="item_is_billing_relevant" Type="Edm.String" Nullable="false" MaxLength="1"/>
+                <Property Name="item_net_weight" Type="Edm.Decimal" Nullable="false" Precision="11" Scale="3"/>
+                <Property Name="item_packing_incompletion" Type="Edm.String" Nullable="false" MaxLength="1"/>
+                <Property Name="item_picking_incompletion" Type="Edm.String" Nullable="false" MaxLength="1"/>
+                <Property Name="item_volume" Type="Edm.Decimal" Nullable="false" Precision="11" Scale="3"/>
+                <Property Name="item_volume_unit" Type="Edm.String" Nullable="false" MaxLength="3"/>
+                <Property Name="item_weight_unit" Type="Edm.String" Nullable="false" MaxLength="3"/>
+                <Property Name="last_change_date" Type="Edm.DateTimeOffset" Precision="7"/>
+                <Property Name="loading_group" Type="Edm.String" Nullable="false" MaxLength="4"/>
+                <Property Name="manufacture_date" Type="Edm.DateTimeOffset" Precision="7"/>
+                <Property Name="material" Type="Edm.String" Nullable="false" MaxLength="40"/>
+                <Property Name="material_by_customer" Type="Edm.String" Nullable="false" MaxLength="35"/>
+                <Property Name="material_freight_group" Type="Edm.String" Nullable="false" MaxLength="8"/>
+                <Property Name="material_group" Type="Edm.String" Nullable="false" MaxLength="9"/>
+                <Property Name="material_is_batch_managed" Type="Edm.Boolean" Nullable="false"/>
+                <Property Name="material_is_int_batch_mana" Type="Edm.Boolean" Nullable="false"/>
+                <Property Name="number_of_serial_numbers" Type="Edm.Int32" Nullable="false"/>
+                <Property Name="order_id" Type="Edm.String" Nullable="false" MaxLength="12"/>
+                <Property Name="order_item" Type="Edm.String" Nullable="false" MaxLength="4"/>
+                <Property Name="original_delivery_quantity" Type="Edm.Decimal" Nullable="false" Precision="10" Scale="3"/>
+                <Property Name="originally_requested_mater" Type="Edm.String" Nullable="false" MaxLength="40"/>
+                <Property Name="overdeliv_tolrtd_lmt_ratio" Type="Edm.Decimal" Nullable="false" Precision="2" Scale="1"/>
+                <Property Name="packing_status" Type="Edm.String" Nullable="false" MaxLength="1"/>
+                <Property Name="partial_delivery_is_allowe" Type="Edm.String" Nullable="false" MaxLength="1"/>
+                <Property Name="payment_guarantee_form" Type="Edm.String" Nullable="false" MaxLength="2"/>
+                <Property Name="picking_confirmation_statu" Type="Edm.String" Nullable="false" MaxLength="1"/>
+                <Property Name="picking_control" Type="Edm.String" Nullable="false" MaxLength="1"/>
+                <Property Name="picking_status" Type="Edm.String" Nullable="false" MaxLength="1"/>
+                <Property Name="plant" Type="Edm.String" Nullable="false" MaxLength="4"/>
+                <Property Name="primary_posting_switch" Type="Edm.String" Nullable="false" MaxLength="1"/>
+                <Property Name="product_availability_date" Type="Edm.DateTimeOffset" Precision="7"/>
+                <Property Name="product_availability_time" Type="Edm.TimeOfDay" Nullable="false"/>
+                <Property Name="product_configuration" Type="Edm.String" Nullable="false" MaxLength="18"/>
+                <Property Name="product_hierarchy_node" Type="Edm.String" Nullable="false" MaxLength="18"/>
+                <Property Name="profitability_segment" Type="Edm.String" Nullable="false" MaxLength="10"/>
+                <Property Name="profit_center" Type="Edm.String" Nullable="false" MaxLength="10"/>
+                <Property Name="proof_of_delivery_relevanc" Type="Edm.String" Nullable="false" MaxLength="1"/>
+                <Property Name="proof_of_delivery_status" Type="Edm.String" Nullable="false" MaxLength="1"/>
+                <Property Name="quantity_is_fixed" Type="Edm.Boolean" Nullable="false"/>
+                <Property Name="receiving_point" Type="Edm.String" Nullable="false" MaxLength="25"/>
+                <Property Name="reference_document_logical" Type="Edm.String" Nullable="false" MaxLength="10"/>
+                <Property Name="reference_sddocument" Type="Edm.String" Nullable="false" MaxLength="10"/>
+                <Property Name="reference_sddocument_categ" Type="Edm.String" Nullable="false" MaxLength="4"/>
+                <Property Name="reference_sddocument_item" Type="Edm.String" Nullable="false" MaxLength="6"/>
+                <Property Name="retail_promotion" Type="Edm.String" Nullable="false" MaxLength="10"/>
+                <Property Name="sales_document_item_type" Type="Edm.String" Nullable="false" MaxLength="1"/>
+                <Property Name="sales_group" Type="Edm.String" Nullable="false" MaxLength="3"/>
+                <Property Name="sales_office" Type="Edm.String" Nullable="false" MaxLength="4"/>
+                <Property Name="sddocument_category" Type="Edm.String" Nullable="false" MaxLength="4"/>
+                <Property Name="sdprocess_status" Type="Edm.String" Nullable="false" MaxLength="1"/>
+                <Property Name="shelf_life_expiration_date" Type="Edm.DateTimeOffset" Precision="7"/>
+                <Property Name="statistics_date" Type="Edm.DateTimeOffset" Precision="7"/>
+                <Property Name="stock_type" Type="Edm.String" Nullable="false" MaxLength="1"/>
+                <Property Name="storage_bin" Type="Edm.String" Nullable="false" MaxLength="10"/>
+                <Property Name="storage_location" Type="Edm.String" Nullable="false" MaxLength="4"/>
+                <Property Name="storage_type" Type="Edm.String" Nullable="false" MaxLength="3"/>
+                <Property Name="subsequent_movement_type" Type="Edm.String" Nullable="false" MaxLength="3"/>
+                <Property Name="transportation_group" Type="Edm.String" Nullable="false" MaxLength="4"/>
+                <Property Name="underdeliv_tolrtd_lmt_rati" Type="Edm.Decimal" Nullable="false" Precision="2" Scale="1"/>
+                <Property Name="unlimited_overdelivery_is" Type="Edm.Boolean" Nullable="false"/>
+                <Property Name="varbl_shipg_procg_duration" Type="Edm.Decimal" Nullable="false" Precision="3" Scale="2"/>
+                <Property Name="warehouse" Type="Edm.String" Nullable="false" MaxLength="3"/>
+                <Property Name="warehouse_activity_status" Type="Edm.String" Nullable="false" MaxLength="1"/>
+                <Property Name="warehouse_staging_area" Type="Edm.String" Nullable="false" MaxLength="10"/>
+                <Property Name="warehouse_stock_category" Type="Edm.String" Nullable="false" MaxLength="1"/>
+                <Property Name="warehouse_storage_bin" Type="Edm.String" Nullable="false" MaxLength="10"/>
+                <NavigationProperty Name="_headers" Type="com.sap.gateway.srvd.zsrv_dn_001.v0001.ZDN_HEADER_001Type" Nullable="false" Partner="_items">
+                    <ReferentialConstraint Property="delivery_document" ReferencedProperty="delivery_document"/>
+                </NavigationProperty>
+            </EntityType>
+            <ComplexType Name="ZISLM_RESULT_001">
+                <Property Name="routInfo" Type="Edm.String" Nullable="false"/>
+                <Property Name="shipFromInfo" Type="Edm.String" Nullable="false"/>
+                <Property Name="shipItemInfo" Type="Edm.String" Nullable="false"/>
+                <Property Name="shipToInfo" Type="Edm.String" Nullable="false"/>
+            </ComplexType>
+            <ComplexType Name="SAP__Message">
+                <Property Name="code" Type="Edm.String" Nullable="false"/>
+                <Property Name="message" Type="Edm.String" Nullable="false"/>
+                <Property Name="target" Type="Edm.String"/>
+                <Property Name="additionalTargets" Type="Collection(Edm.String)" Nullable="false"/>
+                <Property Name="transition" Type="Edm.Boolean" Nullable="false"/>
+                <Property Name="numericSeverity" Type="Edm.Byte" Nullable="false"/>
+                <Property Name="longtextUrl" Type="Edm.String"/>
+            </ComplexType>
+            <Function Name="suggestRoute" IsBound="true">
+                <Parameter Name="_it" Type="com.sap.gateway.srvd.zsrv_dn_001.v0001.ZDN_HEADER_001Type" Nullable="false"/>
+                <ReturnType Type="com.sap.gateway.srvd.zsrv_dn_001.v0001.ZISLM_RESULT_001" Nullable="false"/>
+            </Function>
+            <EntityContainer Name="Container">
+                <EntitySet Name="ZDN_ADDRESS_001" EntityType="com.sap.gateway.srvd.zsrv_dn_001.v0001.ZDN_ADDRESS_001Type">
+                    <NavigationPropertyBinding Path="_header" Target="ZDN_HEADER_001"/>
+                </EntitySet>
+                <EntitySet Name="ZDN_HEADER_001" EntityType="com.sap.gateway.srvd.zsrv_dn_001.v0001.ZDN_HEADER_001Type">
+                    <NavigationPropertyBinding Path="_items" Target="ZDN_ITEM_001"/>
+                    <NavigationPropertyBinding Path="_partners" Target="ZDN_ADDRESS_001"/>
+                </EntitySet>
+                <EntitySet Name="ZDN_ITEM_001" EntityType="com.sap.gateway.srvd.zsrv_dn_001.v0001.ZDN_ITEM_001Type">
+                    <NavigationPropertyBinding Path="_headers" Target="ZDN_HEADER_001"/>
+                </EntitySet>
+            </EntityContainer>
+            <Annotations Target="SAP__self.ZDN_HEADER_001Type/delivery_document">
+                <Annotation Term="SAP__core.Computed"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZDN_HEADER_001Type/_items">
+                <Annotation Term="SAP__common.Composition"/>
+            </Annotations>
+            <Annotations Target="SAP__self.Container/ZDN_HEADER_001">
+                <Annotation Term="SAP__capabilities.NavigationRestrictions">
+                    <Record>
+                        <PropertyValue Property="RestrictedProperties">
+                            <Collection>
+                                <Record>
+                                    <PropertyValue Property="NavigationProperty" NavigationPropertyPath="_items"/>
+                                    <PropertyValue Property="InsertRestrictions">
+                                        <Record>
+                                            <PropertyValue Property="Insertable" Bool="true"/>
+                                        </Record>
+                                    </PropertyValue>
+                                </Record>
+                                <Record>
+                                    <PropertyValue Property="NavigationProperty" NavigationPropertyPath="_partners"/>
+                                    <PropertyValue Property="InsertRestrictions">
+                                        <Record>
+                                            <PropertyValue Property="Insertable" Bool="true"/>
+                                        </Record>
+                                    </PropertyValue>
+                                </Record>
+                            </Collection>
+                        </PropertyValue>
+                    </Record>
+                </Annotation>
+                <Annotation Term="SAP__capabilities.SearchRestrictions">
+                    <Record>
+                        <PropertyValue Property="Searchable" Bool="false"/>
+                    </Record>
+                </Annotation>
+                <Annotation Term="SAP__capabilities.FilterRestrictions">
+                    <Record>
+                        <PropertyValue Property="Filterable" Bool="true"/>
+                        <PropertyValue Property="FilterExpressionRestrictions">
+                            <Collection>
+                                <Record>
+                                    <PropertyValue Property="Property" PropertyPath="etag"/>
+                                    <PropertyValue Property="AllowedExpressions" String="SearchExpression"/>
+                                </Record>
+                            </Collection>
+                        </PropertyValue>
+                    </Record>
+                </Annotation>
+                <Annotation Term="SAP__capabilities.SortRestrictions">
+                    <Record>
+                        <PropertyValue Property="NonSortableProperties">
+                            <Collection>
+                                <PropertyPath>etag</PropertyPath>
+                            </Collection>
+                        </PropertyValue>
+                    </Record>
+                </Annotation>
+                <Annotation Term="SAP__capabilities.InsertRestrictions">
+                    <Record>
+                        <PropertyValue Property="Insertable" Bool="false"/>
+                    </Record>
+                </Annotation>
+                <Annotation Term="SAP__capabilities.DeleteRestrictions">
+                    <Record>
+                        <PropertyValue Property="Deletable" Bool="false"/>
+                    </Record>
+                </Annotation>
+                <Annotation Term="SAP__capabilities.UpdateRestrictions">
+                    <Record>
+                        <PropertyValue Property="Updatable" Bool="false"/>
+                        <PropertyValue Property="NonUpdatableNavigationProperties">
+                            <Collection>
+                                <PropertyPath>_items</PropertyPath>
+                                <PropertyPath>_partners</PropertyPath>
+                            </Collection>
+                        </PropertyValue>
+                        <PropertyValue Property="QueryOptions">
+                            <Record>
+                                <PropertyValue Property="SelectSupported" Bool="true"/>
+                            </Record>
+                        </PropertyValue>
+                    </Record>
+                </Annotation>
+            </Annotations>
+            <Annotations Target="SAP__self.ZDN_HEADER_001Type/_partners">
+                <Annotation Term="SAP__common.Composition"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZDN_HEADER_001Type">
+                <Annotation Term="SAP__common.Label" String="Outbound Delivery Header"/>
+                <Annotation Term="SAP__UI.Facets">
+                    <Collection>
+                        <Record Type="SAP__UI.ReferenceFacet">
+                            <PropertyValue Property="Label" String="Basice Information"/>
+                            <PropertyValue Property="ID" String="basicInfo"/>
+                            <PropertyValue Property="Target" AnnotationPath="@SAP__UI.Identification"/>
+                            <Annotation Term="SAP__UI.PartOfPreview" Bool="true"/>
+                        </Record>
+                    </Collection>
+                </Annotation>
+                <Annotation Term="SAP__UI.HeaderInfo">
+                    <Record>
+                        <PropertyValue Property="TypeName" String="Outbound Delivery"/>
+                        <PropertyValue Property="TypeNamePlural" String="Outbound Deliveries"/>
+                        <PropertyValue Property="Title">
+                            <Record Type="SAP__UI.DataField">
+                                <PropertyValue Property="Label" String="OutboundDeliveryDocucment"/>
+                                <PropertyValue Property="Value" Path="delivery_document"/>
+                            </Record>
+                        </PropertyValue>
+                        <PropertyValue Property="Description">
+                            <Record Type="SAP__UI.DataField">
+                                <PropertyValue Property="Label" String="BillOf Lading"/>
+                                <PropertyValue Property="Value" Path="bill_of_lading"/>
+                            </Record>
+                        </PropertyValue>
+                    </Record>
+                </Annotation>
+                <Annotation Term="SAP__UI.Identification">
+                    <Collection>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="DeliveryDocument"/>
+                            <PropertyValue Property="Value" Path="delivery_document"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="DeliveryRoute"/>
+                            <PropertyValue Property="Value" Path="actual_delivery_route"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="BillOfLading"/>
+                            <PropertyValue Property="Value" Path="bill_of_lading"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="CreatedByUser"/>
+                            <PropertyValue Property="Value" Path="created_by_user"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="DeliverDate"/>
+                            <PropertyValue Property="Value" Path="delivery_date"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="DeliverDocumentBySuppl"/>
+                            <PropertyValue Property="Value" Path="delivery_document_by_suppl"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="TotalNumberOfPackage"/>
+                            <PropertyValue Property="Value" Path="total_number_of_package"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="ShippingPoint"/>
+                            <PropertyValue Property="Value" Path="shipping_point"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="ShippingType"/>
+                            <PropertyValue Property="Value" Path="shipping_type"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="ShipToParty"/>
+                            <PropertyValue Property="Value" Path="ship_to_party"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="SalesOrganization"/>
+                            <PropertyValue Property="Value" Path="sales_organization"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="TransactionCurrency"/>
+                            <PropertyValue Property="Value" Path="transaction_currency"/>
+                        </Record>
+                    </Collection>
+                </Annotation>
+                <Annotation Term="SAP__UI.LineItem">
+                    <Collection>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="DeliveryDocument"/>
+                            <PropertyValue Property="Value" Path="delivery_document"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="DeliveryRoute"/>
+                            <PropertyValue Property="Value" Path="actual_delivery_route"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="BillOfLading"/>
+                            <PropertyValue Property="Value" Path="bill_of_lading"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="CreatedByUser"/>
+                            <PropertyValue Property="Value" Path="created_by_user"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="DeliverDate"/>
+                            <PropertyValue Property="Value" Path="delivery_date"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="DeliverDocumentBySuppl"/>
+                            <PropertyValue Property="Value" Path="delivery_document_by_suppl"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="TotalNumberOfPackage"/>
+                            <PropertyValue Property="Value" Path="total_number_of_package"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="ShippingPoint"/>
+                            <PropertyValue Property="Value" Path="shipping_point"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="ShippingType"/>
+                            <PropertyValue Property="Value" Path="shipping_type"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="ShipToParty"/>
+                            <PropertyValue Property="Value" Path="ship_to_party"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="SalesOrganization"/>
+                            <PropertyValue Property="Value" Path="sales_organization"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="TransactionCurrency"/>
+                            <PropertyValue Property="Value" Path="transaction_currency"/>
+                        </Record>
+                    </Collection>
+                </Annotation>
+                <Annotation Term="SAP__UI.SelectionFields">
+                    <Collection>
+                        <PropertyPath>delivery_document</PropertyPath>
+                        <PropertyPath>shipping_point</PropertyPath>
+                        <PropertyPath>shipping_type</PropertyPath>
+                        <PropertyPath>ship_to_party</PropertyPath>
+                        <PropertyPath>sales_organization</PropertyPath>
+                        <PropertyPath>delivery_date</PropertyPath>
+                    </Collection>
+                </Annotation>
+                <Annotation Term="SAP__common.Messages" Path="SAP__Messages"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZDN_ADDRESS_001Type/delivery_document">
+                <Annotation Term="SAP__core.Computed"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZDN_ADDRESS_001Type/partner_function">
+                <Annotation Term="SAP__core.Computed"/>
+            </Annotations>
+            <Annotations Target="SAP__self.Container/ZDN_ADDRESS_001">
+                <Annotation Term="SAP__capabilities.NavigationRestrictions">
+                    <Record>
+                        <PropertyValue Property="RestrictedProperties">
+                            <Collection>
+                                <Record>
+                                    <PropertyValue Property="NavigationProperty" NavigationPropertyPath="_header"/>
+                                    <PropertyValue Property="InsertRestrictions">
+                                        <Record>
+                                            <PropertyValue Property="Insertable" Bool="false"/>
+                                        </Record>
+                                    </PropertyValue>
+                                </Record>
+                            </Collection>
+                        </PropertyValue>
+                    </Record>
+                </Annotation>
+                <Annotation Term="SAP__capabilities.SearchRestrictions">
+                    <Record>
+                        <PropertyValue Property="Searchable" Bool="false"/>
+                    </Record>
+                </Annotation>
+                <Annotation Term="SAP__capabilities.InsertRestrictions">
+                    <Record>
+                        <PropertyValue Property="Insertable" Bool="false"/>
+                    </Record>
+                </Annotation>
+                <Annotation Term="SAP__capabilities.DeleteRestrictions">
+                    <Record>
+                        <PropertyValue Property="Deletable" Bool="false"/>
+                    </Record>
+                </Annotation>
+                <Annotation Term="SAP__capabilities.UpdateRestrictions">
+                    <Record>
+                        <PropertyValue Property="Updatable" Bool="false"/>
+                        <PropertyValue Property="NonUpdatableNavigationProperties">
+                            <Collection>
+                                <PropertyPath>_header</PropertyPath>
+                            </Collection>
+                        </PropertyValue>
+                        <PropertyValue Property="QueryOptions">
+                            <Record>
+                                <PropertyValue Property="SelectSupported" Bool="true"/>
+                            </Record>
+                        </PropertyValue>
+                    </Record>
+                </Annotation>
+            </Annotations>
+            <Annotations Target="SAP__self.ZDN_ADDRESS_001Type">
+                <Annotation Term="SAP__common.Label" String="Outbound Delivery Address"/>
+                <Annotation Term="SAP__UI.HeaderInfo">
+                    <Record>
+                        <PropertyValue Property="TypeName" String="Ship To Partner Address"/>
+                        <PropertyValue Property="TypeNamePlural" String="Ship To Partner Addresses"/>
+                        <PropertyValue Property="Title">
+                            <Record Type="SAP__UI.DataField">
+                                <PropertyValue Property="Label" String="OutboundDeliveryDocucment"/>
+                                <PropertyValue Property="Value" Path="delivery_document"/>
+                            </Record>
+                        </PropertyValue>
+                        <PropertyValue Property="Description">
+                            <Record Type="SAP__UI.DataField">
+                                <PropertyValue Property="Label" String="Partner Function"/>
+                                <PropertyValue Property="Value" Path="partner_function"/>
+                            </Record>
+                        </PropertyValue>
+                    </Record>
+                </Annotation>
+            </Annotations>
+            <Annotations Target="SAP__self.ZDN_ITEM_001Type/delivery_document">
+                <Annotation Term="SAP__core.Computed"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZDN_ITEM_001Type/delivery_document_item">
+                <Annotation Term="SAP__core.Computed"/>
+            </Annotations>
+            <Annotations Target="SAP__self.Container/ZDN_ITEM_001">
+                <Annotation Term="SAP__capabilities.NavigationRestrictions">
+                    <Record>
+                        <PropertyValue Property="RestrictedProperties">
+                            <Collection>
+                                <Record>
+                                    <PropertyValue Property="NavigationProperty" NavigationPropertyPath="_headers"/>
+                                    <PropertyValue Property="InsertRestrictions">
+                                        <Record>
+                                            <PropertyValue Property="Insertable" Bool="false"/>
+                                        </Record>
+                                    </PropertyValue>
+                                </Record>
+                            </Collection>
+                        </PropertyValue>
+                    </Record>
+                </Annotation>
+                <Annotation Term="SAP__capabilities.SearchRestrictions">
+                    <Record>
+                        <PropertyValue Property="Searchable" Bool="false"/>
+                    </Record>
+                </Annotation>
+                <Annotation Term="SAP__capabilities.InsertRestrictions">
+                    <Record>
+                        <PropertyValue Property="Insertable" Bool="false"/>
+                    </Record>
+                </Annotation>
+                <Annotation Term="SAP__capabilities.DeleteRestrictions">
+                    <Record>
+                        <PropertyValue Property="Deletable" Bool="false"/>
+                    </Record>
+                </Annotation>
+                <Annotation Term="SAP__capabilities.UpdateRestrictions">
+                    <Record>
+                        <PropertyValue Property="Updatable" Bool="false"/>
+                        <PropertyValue Property="NonUpdatableNavigationProperties">
+                            <Collection>
+                                <PropertyPath>_headers</PropertyPath>
+                            </Collection>
+                        </PropertyValue>
+                        <PropertyValue Property="QueryOptions">
+                            <Record>
+                                <PropertyValue Property="SelectSupported" Bool="true"/>
+                            </Record>
+                        </PropertyValue>
+                    </Record>
+                </Annotation>
+            </Annotations>
+            <Annotations Target="SAP__self.ZDN_ITEM_001Type">
+                <Annotation Term="SAP__common.Label" String="ZDN_ITEM_001"/>
+                <Annotation Term="SAP__UI.Facets">
+                    <Collection>
+                        <Record Type="SAP__UI.ReferenceFacet">
+                            <PropertyValue Property="Label" String="General"/>
+                            <PropertyValue Property="ID" String="general"/>
+                            <PropertyValue Property="Target" AnnotationPath="@SAP__UI.Identification"/>
+                        </Record>
+                    </Collection>
+                </Annotation>
+                <Annotation Term="SAP__UI.HeaderInfo">
+                    <Record>
+                        <PropertyValue Property="TypeName" String="Outbound Delivery Item"/>
+                        <PropertyValue Property="TypeNamePlural" String="Outbound Delivery Items"/>
+                        <PropertyValue Property="Title">
+                            <Record Type="SAP__UI.DataField">
+                                <PropertyValue Property="Value" Path="delivery_document_item"/>
+                            </Record>
+                        </PropertyValue>
+                        <PropertyValue Property="Description">
+                            <Record Type="SAP__UI.DataField">
+                                <PropertyValue Property="Value" Path="delivery_document"/>
+                            </Record>
+                        </PropertyValue>
+                    </Record>
+                </Annotation>
+                <Annotation Term="SAP__UI.Identification">
+                    <Collection>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="DeliveryDocument"/>
+                            <PropertyValue Property="Value" Path="delivery_document"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataFieldForAction">
+                            <PropertyValue Property="Label" String="Render"/>
+                            <PropertyValue Property="Action" String="">
+                                <Annotation Term="SAP__core.Messages">
+                                    <Collection>
+                                        <Record>
+                                            <PropertyValue Property="message" String="ERROR: Mandatory Value for Action not found"/>
+                                            <PropertyValue Property="severity" String="error"/>
+                                        </Record>
+                                    </Collection>
+                                </Annotation>
+                            </PropertyValue>
+                            <PropertyValue Property="InvocationGrouping" EnumMember="SAP__UI.OperationGroupingType/Isolated"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="DeliveryDocumentItem"/>
+                            <PropertyValue Property="Value" Path="delivery_document_item"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="ActualDelivedQuantityInBa"/>
+                            <PropertyValue Property="Value" Path="actual_delivered_qty_in_ba"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="ActualDelivedQuantity"/>
+                            <PropertyValue Property="Value" Path="actual_delivery_quantity"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="ActualCustomerGroup"/>
+                            <PropertyValue Property="Value" Path="additional_customer_group"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="BaseUnit"/>
+                            <PropertyValue Property="Value" Path="base_unit"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="Batch"/>
+                            <PropertyValue Property="Value" Path="batch"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="BatchBySupplier"/>
+                            <PropertyValue Property="Value" Path="batch_by_supplier"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="BatchClassification"/>
+                            <PropertyValue Property="Value" Path="batch_classification"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="Material"/>
+                            <PropertyValue Property="Value" Path="material"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="NumberOfSerialNumbers"/>
+                            <PropertyValue Property="Value" Path="number_of_serial_numbers"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="Plant"/>
+                            <PropertyValue Property="Value" Path="plant"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="QuantityUnit"/>
+                            <PropertyValue Property="Value" Path="delivery_quantity_unit"/>
+                        </Record>
+                    </Collection>
+                </Annotation>
+                <Annotation Term="SAP__UI.LineItem">
+                    <Collection>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="DeliveryDocument"/>
+                            <PropertyValue Property="Value" Path="delivery_document"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="DeliveryDocumentItem"/>
+                            <PropertyValue Property="Value" Path="delivery_document_item"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="ActualDelivedQuantityInBa"/>
+                            <PropertyValue Property="Value" Path="actual_delivered_qty_in_ba"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="ActualDelivedQuantity"/>
+                            <PropertyValue Property="Value" Path="actual_delivery_quantity"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="ActualCustomerGroup"/>
+                            <PropertyValue Property="Value" Path="additional_customer_group"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="BaseUnit"/>
+                            <PropertyValue Property="Value" Path="base_unit"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Value" Path="additional_customer_grou_2"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="Batch"/>
+                            <PropertyValue Property="Value" Path="batch"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="BatchBySupplier"/>
+                            <PropertyValue Property="Value" Path="batch_by_supplier"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="BatchClassification"/>
+                            <PropertyValue Property="Value" Path="batch_classification"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="Material"/>
+                            <PropertyValue Property="Value" Path="material"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="NumberOfSerialNumbers"/>
+                            <PropertyValue Property="Value" Path="number_of_serial_numbers"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="Plant"/>
+                            <PropertyValue Property="Value" Path="plant"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="QuantityUnit"/>
+                            <PropertyValue Property="Value" Path="delivery_quantity_unit"/>
+                        </Record>
+                    </Collection>
+                </Annotation>
+            </Annotations>
+            <Annotations Target="SAP__self.Container">
+                <Annotation Term="SAP__common.ApplyMultiUnitBehaviorForSortingAndFiltering" Bool="true"/>
+                <Annotation Term="SAP__capabilities.FilterFunctions">
+                    <Collection>
+                        <String>eq</String>
+                        <String>ne</String>
+                        <String>gt</String>
+                        <String>ge</String>
+                        <String>lt</String>
+                        <String>le</String>
+                        <String>and</String>
+                        <String>or</String>
+                        <String>contains</String>
+                        <String>startswith</String>
+                        <String>endswith</String>
+                        <String>any</String>
+                        <String>all</String>
+                    </Collection>
+                </Annotation>
+                <Annotation Term="SAP__support.TechnicalInfoLinks">
+                    <Record>
+                        <PropertyValue Property="Url" String="../../../../default/iwbep/common/0001/$metadata"/>
+                        <PropertyValue Property="FunctionImport" String="GetTechnicalInfoLinks"/>
+                    </Record>
+                </Annotation>
+                <Annotation Term="SAP__capabilities.SupportedFormats">
+                    <Collection>
+                        <String>application/json</String>
+                        <String>application/pdf</String>
+                    </Collection>
+                </Annotation>
+                <Annotation Term="SAP__PDF.Features">
+                    <Record>
+                        <PropertyValue Property="DocumentDescriptionReference" String="../../../../default/iwbep/common/0001/$metadata"/>
+                        <PropertyValue Property="DocumentDescriptionCollection" String="MyDocumentDescriptions"/>
+                        <PropertyValue Property="ArchiveFormat" Bool="true"/>
+                        <PropertyValue Property="Border" Bool="true"/>
+                        <PropertyValue Property="CoverPage" Bool="true"/>
+                        <PropertyValue Property="FitToPage" Bool="true"/>
+                        <PropertyValue Property="FontName" Bool="true"/>
+                        <PropertyValue Property="FontSize" Bool="true"/>
+                        <PropertyValue Property="HeaderFooter" Bool="true"/>
+                        <PropertyValue Property="IANATimezoneFormat" Bool="true"/>
+                        <PropertyValue Property="Margin" Bool="true"/>
+                        <PropertyValue Property="Padding" Bool="true"/>
+                        <PropertyValue Property="ResultSizeDefault" Int="20000"/>
+                        <PropertyValue Property="ResultSizeMaximum" Int="20000"/>
+                        <PropertyValue Property="Signature" Bool="true"/>
+                        <PropertyValue Property="TextDirectionLayout" Bool="true"/>
+                        <PropertyValue Property="Treeview" Bool="true"/>
+                        <PropertyValue Property="UploadToFileShare" Bool="true"/>
+                    </Record>
+                </Annotation>
+                <Annotation Term="SAP__capabilities.KeyAsSegmentSupported"/>
+                <Annotation Term="SAP__capabilities.AsynchronousRequestsSupported"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZDN_HEADER_001Type/complete_delivery_is_defin">
+                <Annotation Term="SAP__UI.Hidden"/>
+                <Annotation Term="SAP__common.Label" String="Truth Value"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Truth Value: True/False"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZDN_HEADER_001Type/delivery_date">
+                <Annotation Term="SAP__common.Label" String="Time Stamp"/>
+                <Annotation Term="SAP__common.QuickInfo" String="UTC Time Stamp in Long Form (YYYYMMDDhhmmssmmmuuun)"/>
+                <Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&amp;id=TIMESTAMPL"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZDN_HEADER_001Type/delivery_is_in_plant">
+                <Annotation Term="SAP__common.Label" String="Truth Value"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Truth Value: True/False"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZDN_HEADER_001Type/order_combination_is_allow">
+                <Annotation Term="SAP__common.Label" String="Truth Value"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Truth Value: True/False"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZDN_ADDRESS_001Type/pobox_is_without_number">
+                <Annotation Term="SAP__common.Label" String="Truth Value"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Truth Value: True/False"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZDN_ITEM_001Type/creation_date">
+                <Annotation Term="SAP__common.Label" String="Time Stamp"/>
+                <Annotation Term="SAP__common.QuickInfo" String="UTC Time Stamp in Long Form (YYYYMMDDhhmmssmmmuuun)"/>
+                <Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&amp;id=TIMESTAMPL"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZDN_ITEM_001Type/is_completely_delivered">
+                <Annotation Term="SAP__common.Label" String="Truth Value"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Truth Value: True/False"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZDN_ITEM_001Type/is_separate_valuation">
+                <Annotation Term="SAP__common.Label" String="Truth Value"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Truth Value: True/False"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZDN_ITEM_001Type/last_change_date">
+                <Annotation Term="SAP__common.Label" String="Time Stamp"/>
+                <Annotation Term="SAP__common.QuickInfo" String="UTC Time Stamp in Long Form (YYYYMMDDhhmmssmmmuuun)"/>
+                <Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&amp;id=TIMESTAMPL"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZDN_ITEM_001Type/manufacture_date">
+                <Annotation Term="SAP__common.Label" String="Time Stamp"/>
+                <Annotation Term="SAP__common.QuickInfo" String="UTC Time Stamp in Long Form (YYYYMMDDhhmmssmmmuuun)"/>
+                <Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&amp;id=TIMESTAMPL"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZDN_ITEM_001Type/material_is_batch_managed">
+                <Annotation Term="SAP__common.Label" String="Truth Value"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Truth Value: True/False"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZDN_ITEM_001Type/material_is_int_batch_mana">
+                <Annotation Term="SAP__common.Label" String="Truth Value"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Truth Value: True/False"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZDN_ITEM_001Type/product_availability_date">
+                <Annotation Term="SAP__common.Label" String="Time Stamp"/>
+                <Annotation Term="SAP__common.QuickInfo" String="UTC Time Stamp in Long Form (YYYYMMDDhhmmssmmmuuun)"/>
+                <Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&amp;id=TIMESTAMPL"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZDN_ITEM_001Type/quantity_is_fixed">
+                <Annotation Term="SAP__common.Label" String="Truth Value"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Truth Value: True/False"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZDN_ITEM_001Type/shelf_life_expiration_date">
+                <Annotation Term="SAP__common.Label" String="Time Stamp"/>
+                <Annotation Term="SAP__common.QuickInfo" String="UTC Time Stamp in Long Form (YYYYMMDDhhmmssmmmuuun)"/>
+                <Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&amp;id=TIMESTAMPL"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZDN_ITEM_001Type/statistics_date">
+                <Annotation Term="SAP__common.Label" String="Time Stamp"/>
+                <Annotation Term="SAP__common.QuickInfo" String="UTC Time Stamp in Long Form (YYYYMMDDhhmmssmmmuuun)"/>
+                <Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&amp;id=TIMESTAMPL"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZDN_ITEM_001Type/unlimited_overdelivery_is">
+                <Annotation Term="SAP__common.Label" String="Truth Value"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Truth Value: True/False"/>
+            </Annotations>
+        </Schema>
+    </edmx:DataServices>
+</edmx:Edmx>

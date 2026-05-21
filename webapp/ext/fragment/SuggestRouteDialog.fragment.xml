@@ -1,0 +1,53 @@
+<core:FragmentDefinition
+    xmlns="sap.m"
+    xmlns:core="sap.ui.core"
+    xmlns:form="sap.ui.layout.form">
+
+    <Dialog
+        id="suggestRouteDialog"
+        title="Suggested Route"
+        contentWidth="40rem">
+
+        <content>
+            <form:SimpleForm id="_IDGenSimpleForm1"
+                editable="false"
+                layout="ResponsiveGridLayout"
+                labelSpanXL="4"
+                labelSpanL="4"
+                labelSpanM="4"
+                labelSpanS="12"
+                columnsXL="1"
+                columnsL="1"
+                columnsM="1">
+
+                <form:content>
+                    <core:Title id="_IDGenTitle" text="Route Info"/>
+                    <Label id="_IDGenLabel" text="Route"/>
+                    <Text id="_IDGenText" text="{suggestRoute>/routInfo}"/>
+
+                    <core:Title id="_IDGenTitle1" text="Ship From"/>
+                    <Label id="_IDGenLabel1" text="Ship From"/>
+                    <Text id="_IDGenText1" text="{suggestRoute>/shipFromInfo}"/>
+
+                    <core:Title id="_IDGenTitle2" text="Ship Items"/>
+                    <Label id="_IDGenLabel2" text="Ship Items"/>
+                    <Text id="_IDGenText2" text="{suggestRoute>/shipItemInfo}"/>
+
+                    <core:Title id="_IDGenTitle3" text="Ship To"/>
+                    <Label id="_IDGenLabel3" text="Ship To"/>
+                    <Text id="_IDGenText3" text="{suggestRoute>/shipToInfo}"/>
+                </form:content>
+
+            </form:SimpleForm>
+        </content>
+
+        <endButton>
+            <Button id="_IDGenButton"
+                text="Close"
+                type="Emphasized"
+                press=".onCloseSuggestRouteDialog"/>
+        </endButton>
+
+    </Dialog>
+
+</core:FragmentDefinition>
